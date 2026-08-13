@@ -1,0 +1,112 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening"
+      ],
+      "responses": [
+        "Hello! How can I help you today?",
+        "Hi! Welcome to our customer support.",
+        "Hey! How may I assist you?"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "Where is my order",
+        "Track my order",
+        "Order status",
+        "Where is my package",
+        "I want to track my order"
+      ],
+      "responses": [
+        "Sure! Please provide your order ID so I can help you track it.",
+        "Please share your order ID to check the current status."
+      ]
+    },
+    {
+      "tag": "return",
+      "patterns": [
+        "How can I return a product",
+        "I want to return my order",
+        "How do I return an item",
+        "Can I return my product",
+        "Return policy"
+      ],
+      "responses": [
+        "You can request a return within 7 days of delivery. Please provide your order ID."
+      ]
+    },
+    {
+      "tag": "refund",
+      "patterns": [
+        "When will I get my refund",
+        "How long does refund take",
+        "I want a refund",
+        "Refund status",
+        "Where is my refund"
+      ],
+      "responses": [
+        "Refunds are usually processed within 5-7 business days after approval."
+      ]
+    },
+    {
+      "tag": "payment",
+      "patterns": [
+        "What payment methods do you accept",
+        "How can I pay",
+        "Payment options",
+        "Can I pay online",
+        "Do you accept UPI"
+      ],
+      "responses": [
+        "We accept UPI, debit cards, credit cards and other online payment methods."
+      ]
+    },
+    {
+      "tag": "product",
+      "patterns": [
+        "Tell me about your products",
+        "What products do you sell",
+        "Product information",
+        "I want product details",
+        "Show me your products"
+      ],
+      "responses": [
+        "We offer a variety of products. Please tell me which product you are interested in."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact support",
+        "Contact customer care",
+        "I need customer support",
+        "Talk to an agent",
+        "Customer care number"
+      ],
+      "responses": [
+        "Our customer support team is available to help. Please provide your issue and we will assist you."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "Bye",
+        "Goodbye",
+        "See you",
+        "Thanks bye",
+        "Thank you"
+      ],
+      "responses": [
+        "You're welcome! Have a great day!",
+        "Goodbye! Thanks for contacting us."
+      ]
+    }
+  ]
+}
